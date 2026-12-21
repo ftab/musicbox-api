@@ -29,10 +29,9 @@ To add a song, simply paste a YouTube, Bandcamp or SoundCloud URL.
 * [.link <nick> and .unlink <nick>](#link)
 * [.similar [query]](#similar)
 * [.band <artist>](#band)
-* [.lastfm-recent <username>](#lastfm-recent)
 * [.yn [string]](#yn)
 * [.8ball [string]](#8ball)
-* [.choose <string>](#choose)
+* [.choose|.decide|.pick <string>](#choose)
 * [.img <url>](#img)
 * [.drink](#drink)
 * [.bots](#bots)
@@ -134,11 +133,7 @@ If no query is provided, it will use the currently playing song from the stream.
 
 ## `.band <artist>`
 
-The bot will query the last.fm API to show information about an artist.
-
-## `.lastfm-recent <username>`
-
-The bot will show the latest scrobbled song of a last.fm user.
+The bot will try to query the musicbrainz API to show information about an artist.
 
 ## `.yn [string]`
 
